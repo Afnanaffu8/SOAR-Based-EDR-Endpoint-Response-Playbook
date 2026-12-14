@@ -79,6 +79,8 @@ This structure makes the workflow easier to test, maintain, and extend for addit
 
 Detailed implementation documentation and the associated research paper are available in the repository.
 View playbook : https://peaceful-nest-2395.tines.com/stories/60290
+Documantation : https://docs.google.com/document/d/1-vMH2ivsS9gqKi123KfkA8tPUh1nFf-o/edit?usp=drive_link&ouid=100960562408308770031&rtpof=true&sd=true
+Research paper : https://docs.google.com/document/d/1EnKVyFK6Vt36MAAc7suEt9LbvRKYahFs/edit?usp=sharing&ouid=100960562408308770031&rtpof=true&sd=true
 
 
 ## Conclusion
